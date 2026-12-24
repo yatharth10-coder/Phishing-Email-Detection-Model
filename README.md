@@ -4,6 +4,13 @@ A Python and Scikit-learn email-security mini project that classifies email text
 
 [![Python tests](https://github.com/yatharth10-coder/Phishing-Email-Detection-Model/actions/workflows/tests.yml/badge.svg)](https://github.com/yatharth10-coder/Phishing-Email-Detection-Model/actions/workflows/tests.yml)
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-36C7A3?logo=streamlit)](https://phishing-email-detection-model.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![ML](https://img.shields.io/badge/Model-Multinomial%20Naive%20Bayes-FF9B55)
+![Accuracy](https://img.shields.io/badge/Held--out%20accuracy-90.18%25-36C7A3)
+
+**[Launch live dashboard](https://phishing-email-detection-model.streamlit.app/)** · [Source code](https://github.com/yatharth10-coder/Phishing-Email-Detection-Model)
+
 **Educational security assessment:** the application does not open links or perform reputation lookups. Classifications are predictions, not a guarantee that an email is safe. Use fictional or redacted text in the public demo; it processes submitted content on the hosted Python server.
 
 ## Dashboard
@@ -151,7 +158,7 @@ At [Streamlit Community Cloud](https://share.streamlit.io/), create an app from 
 - Main file: app.py
 - Python version: 3.12
 
-Deploy and test both example inputs and JSON downloads. An actual deployed URL can be added to this README after testing.
+Deploy and test both example inputs and JSON downloads. The deployed application is available at [Phishing Email Detection Model](https://phishing-email-detection-model.streamlit.app/).
 
 ## Automated tests
 
@@ -200,6 +207,11 @@ Phishing-Email-Detection-Model/
 - The fixed vocabulary and capped features sacrifice information and may miss novel, multilingual, obfuscated or very short messages.
 - Submitted email text in the hosted dashboard is processed on its server and temporarily held in the user session. No raw text is intentionally written to disk by the application. Do not submit sensitive messages.
 - This project is a learning tool, not an enterprise email-security product.
+
+## Author
+
+**Yatharth Ganeshe** — BCA, Amity University Mumbai  
+[GitHub profile](https://github.com/yatharth10-coder)
 
 ## References
 
