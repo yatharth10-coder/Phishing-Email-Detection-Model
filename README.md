@@ -213,9 +213,3 @@ Phishing-Email-Detection-Model/
 **Yatharth Ganeshe** — BCA, Amity University Mumbai  
 [GitHub profile](https://github.com/yatharth10-coder)
 
-## References
-
-- Tutorial: [Asim Code — Phishing Email Detection in Python](https://youtu.be/5qica9DYTGY), supplied transcript; [reference repository](https://github.com/asimcode2050/Asim-Code-Youtube-Channel-Code). This project independently implements the tutorial's vectorization, train/test split, MultinomialNB and evaluation concepts, with expanded features and a genuine sourced dataset.
-- [Scikit-learn CountVectorizer](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html)
-- [Scikit-learn MultinomialNB](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.MultinomialNB.html)
-- [Phishing Email Dataset card](https://huggingface.co/datasets/zefang-liu/phishing-email-dataset)
