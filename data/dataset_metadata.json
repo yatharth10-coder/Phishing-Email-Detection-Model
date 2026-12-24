@@ -1,0 +1,23 @@
+{
+  "source": "Cyber Cop / Phishing Email Detection (Kaggle); zefang-liu mirror (Hugging Face)",
+  "source_url": "https://huggingface.co/datasets/zefang-liu/phishing-email-dataset",
+  "source_sha256": "18ef4fff1acb8986f0ab01e83ede6025420c829656af5a377560fce17e153b97",
+  "matches_documented_source": true,
+  "source_license": "LGPL-3.0 (mirror's declared license)",
+  "source_records": 18650,
+  "excluded_missing_blank": 19,
+  "excluded_oversize": 92,
+  "excluded_other_label": 0,
+  "excluded_no_generic_vocabulary": 585,
+  "excluded_conflicting_group_rows": 54,
+  "excluded_exact_feature_duplicates": 1613,
+  "prepared_records": 16287,
+  "prepared_groups": 15962,
+  "prepared_labels": {
+    "Safe": 10380,
+    "Phishing": 5907
+  },
+  "prepared_sha256": "25dc1ce1c70c00b76353eabec436ebb3222f412680dee94a13737b34b965e429",
+  "grouping": "Hash of generic token presence set (count-insensitive); entire mixed-label groups removed; same group never crosses split.",
+  "privacy": "No raw email bodies or raw URL/email addresses intentionally retained. Generic allowlisted sorted tokens and capped numeric features only; group hash derives from generic token presence. Not a formal anonymization guarantee."
+}
